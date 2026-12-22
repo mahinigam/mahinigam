@@ -3,6 +3,8 @@ from pathlib import Path
 import tempfile
 import unittest
 from unittest.mock import patch
+import urllib.error
+import xml.etree.ElementTree as ET
 
 
 SCRIPT = Path(__file__).resolve().parents[1] / "scripts" / "update_readme.py"
@@ -53,19 +55,102 @@ class GeneratedSectionTests(unittest.TestCase):
             {"languages_url": "ignored", "fork": True},
             {"languages_url": "ignored", "archived": True},
         ]
-        with patch.object(
-            MODULE,
-            "api",
-            return_value={"Python": 3, "Rust": 1, "HTML": 20},
-        ) as api:
-            languages = MODULE.build_languages(repos)
+        with tempfile.TemporaryDirectory() as directory:
+            svg_path = Path(directory) / "assets" / "languages.svg"
+            with (
+                patch.object(MODULE, "LANG_SVG", svg_path),
+                patch.object(
+                    MODULE,
+                    "api",
+                    return_value={"Python": 3, "Rust": 1, "HTML": 20},
+                ) as api,
+            ):
+                languages = MODULE.build_languages(repos)
+            svg_text = svg_path.read_text(encoding="utf-8")
 
         api.assert_called_once_with(repos[0]["languages_url"])
-        self.assertIn("Python", languages)
-        self.assertIn("Rust", languages)
+        self.assertIn("./assets/languages.svg", languages)
+        self.assertIn("Python 75.0%", languages)
+        self.assertIn("Rust 25.0%", languages)
         self.assertNotIn("HTML", languages)
-        self.assertIn("75.0%", languages)
-        self.assertIn("25.0%", languages)
+        self.assertIn("Python", svg_text)
+        self.assertIn("Rust", svg_text)
+        self.assertNotIn("HTML", svg_text)
+        self.assertIn("75.0%", svg_text)
+        self.assertIn("25.0%", svg_text)
+        ET.fromstring(svg_text)
+
+    def test_build_languages_aggregates_remaining_languages_into_other(self):
+        repos = [{"languages_url": "https://api.github.com/repos/example/poly/languages"}]
+        counts = {
+            "TypeScript": 578,
+            "Python": 253,
+            "JavaScript": 92,
+            "Rust": 42,
+            "Swift": 13,
+            "Go": 12,
+            "Shell": 10,
+        }
+        with tempfile.TemporaryDirectory() as directory:
+            svg_path = Path(directory) / "languages.svg"
+            with (
+                patch.object(MODULE, "LANG_SVG", svg_path),
+                patch.object(MODULE, "api", return_value=counts),
+            ):
+                markup = MODULE.build_languages(repos)
+            svg_text = svg_path.read_text(encoding="utf-8")
+
+        self.assertIn(
+            'alt="Source code distribution: TypeScript 57.8%, Python 25.3%, '
+            'JavaScript 9.2%, Rust 4.2%, Swift 1.3%, Other 2.2%"',
+            markup,
+        )
+        self.assertIn("Other", svg_text)
+        self.assertIn("2.2%", svg_text)
+        self.assertIn("#64748B", svg_text)
+        ET.fromstring(svg_text)
+
+    def test_render_languages_svg_escapes_special_chars_and_uses_palette(self):
+        entries = [
+            ("TypeScript", 57.8, 578),
+            ("C & C++", 25.3, 253),
+            ("JavaScript", 9.2, 92),
+            ("Rust", 4.2, 42),
+            ("Swift <6>", 1.3, 13),
+            ("Other", 2.2, 22),
+        ]
+        svg_text = MODULE.render_languages_svg(entries, total_bytes=1000)
+
+        root = ET.fromstring(svg_text)
+        self.assertEqual(root.attrib["viewBox"], "0 0 840 388")
+        self.assertIn("C &amp; C++", svg_text)
+        self.assertIn("Swift &lt;6&gt;", svg_text)
+        self.assertIn("#38BDF8", svg_text)
+        self.assertIn("#FF2E43", svg_text)
+        self.assertIn("#64748B", svg_text)
+        self.assertIn("SOURCE CODE DISTRIBUTION", svg_text)
+
+    def test_build_languages_rate_limit_preserves_existing_svg(self):
+        repos = [{"languages_url": "https://api.github.com/repos/example/a/languages"}]
+        existing_svg = '<svg xmlns="http://www.w3.org/2000/svg"><text>cached</text></svg>'
+        http_429 = urllib.error.HTTPError(
+            url=repos[0]["languages_url"],
+            code=429,
+            msg="Too Many Requests",
+            hdrs=None,
+            fp=None,
+        )
+        with tempfile.TemporaryDirectory() as directory:
+            svg_path = Path(directory) / "languages.svg"
+            svg_path.write_text(existing_svg, encoding="utf-8")
+            with (
+                patch.object(MODULE, "LANG_SVG", svg_path),
+                patch.object(MODULE, "api", side_effect=http_429),
+            ):
+                with self.assertRaisesRegex(RuntimeError, "rate limit"):
+                    MODULE.build_languages(repos)
+
+            self.assertEqual(svg_path.read_text(encoding="utf-8"), existing_svg)
 
     def test_build_activity_falls_back_to_repository_push_metadata(self):
         repos = [

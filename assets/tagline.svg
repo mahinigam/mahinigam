@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 44" width="820" height="44" role="img" aria-label="Game Theory • Multi-Agent Systems • Incentive Design | Building resilient APIs, caching layers, and RAG pipelines | Turning models into deterministic production services">
+  <defs>
+    <filter id="dot-glow" x="-120%" y="-120%" width="340%" height="340%">
+      <feGaussianBlur stdDeviation="2.4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .mono {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Fira Code", monospace;
+        font-size: 15px;
+        font-weight: 500;
+        letter-spacing: 0.25px;
+      }
+      .line {
+        opacity: 0;
+        fill: #38BDF8;
+        animation-duration: 12s;
+        animation-iteration-count: infinite;
+        animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+      }
+      .l1 { animation-name: fadeLine1; }
+      .l2 { animation-name: fadeLine2; }
+      .l3 { animation-name: fadeLine3; }
+
+      .dot-cycle {
+        animation: dotColor 12s ease-in-out infinite;
+      }
+      .cursor-blink {
+        animation: blink 1.1s step-end infinite;
+      }
+
+      /* Strict non-overlapping 12s cycle: L1 0-30%, L2 33-63%, L3 66-96% */
+      @keyframes fadeLine1 {
+        0%   { opacity: 0; transform: translateY(3px); }
+        4%   { opacity: 1; transform: translateY(0); }
+        26%  { opacity: 1; transform: translateY(0); }
+        30%  { opacity: 0; transform: translateY(-3px); }
+        100% { opacity: 0; transform: translateY(-3px); }
+      }
+      @keyframes fadeLine2 {
+        0%   { opacity: 0; transform: translateY(3px); }
+        32%  { opacity: 0; transform: translateY(3px); }
+        37%  { opacity: 1; transform: translateY(0); }
+        59%  { opacity: 1; transform: translateY(0); }
+        63%  { opacity: 0; transform: translateY(-3px); }
+        100% { opacity: 0; transform: translateY(-3px); }
+      }
+      @keyframes fadeLine3 {
+        0%   { opacity: 0; transform: translateY(3px); }
+        65%  { opacity: 0; transform: translateY(3px); }
+        70%  { opacity: 1; transform: translateY(0); }
+        92%  { opacity: 1; transform: translateY(0); }
+        96%  { opacity: 0; transform: translateY(-3px); }
+        100% { opacity: 0; transform: translateY(-3px); }
+      }
+
+      @keyframes dotColor {
+        0%, 29%   { fill: #38BDF8; }
+        33%, 62%  { fill: #2DD4BF; }
+        66%, 95%  { fill: #FF2E43; }
+        100%      { fill: #38BDF8; }
+      }
+      @keyframes blink {
+        0%, 49%   { opacity: 0.85; }
+        50%, 100% { opacity: 0.1; }
+      }
+    </style>
+  </defs>
+
+  <!-- Left glowing status indicator & subtle prompt chevron -->
+  <circle cx="118" cy="22" r="3.4" class="dot-cycle" filter="url(#dot-glow)"/>
+  <text x="132" y="27" class="mono" fill="#64748B">›</text>
+
+  <!-- Strictly non-overlapping cycling taglines -->
+  <text x="148" y="27" class="mono line l1">Game Theory • Multi-Agent Systems • Incentive Design</text>
+  <text x="148" y="27" class="mono line l2">Building resilient APIs, caching layers, and RAG pipelines</text>
+  <text x="148" y="27" class="mono line l3">Turning models into deterministic production services</text>
+
+  <!-- Subtle trailing live indicator tick -->
+  <rect x="702" y="15" width="2" height="14" rx="1" fill="#38BDF8" class="cursor-blink"/>
+</svg>

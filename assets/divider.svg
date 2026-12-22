@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 20" width="1200" height="20" role="presentation">
+  <defs>
+    <linearGradient id="div-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1E293B" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#38BDF8" stop-opacity="0.18"/>
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.32"/>
+      <stop offset="75%" stop-color="#38BDF8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#1E293B" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="red-pin-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FF2E43" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#FF2E43" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .pin-pulse {
+        animation: pinPulse 3.4s ease-in-out infinite;
+      }
+      @keyframes pinPulse {
+        0%, 100% { opacity: 0.95; }
+        50% { opacity: 0.45; }
+      }
+    </style>
+  </defs>
+
+  <!-- Subtle fading central hairline -->
+  <line x1="180" y1="10" x2="1020" y2="10" stroke="url(#div-line)" stroke-width="0.9"/>
+
+  <!-- Outward fading Antigravity dot-matrix rule -->
+  <g>
+    <circle cx="564.0" cy="10" r="1.55" fill="#38BDF8" fill-opacity="0.64"/>
+    <circle cx="636.0" cy="10" r="1.55" fill="#38BDF8" fill-opacity="0.64"/>
+    <circle cx="549.5" cy="10" r="1.52" fill="#38BDF8" fill-opacity="0.62"/>
+    <circle cx="650.5" cy="10" r="1.52" fill="#38BDF8" fill-opacity="0.62"/>
+    <circle cx="535.0" cy="10" r="1.50" fill="#818CF8" fill-opacity="0.56"/>
+    <circle cx="665.0" cy="10" r="1.50" fill="#818CF8" fill-opacity="0.56"/>
+    <circle cx="520.5" cy="10" r="1.47" fill="#818CF8" fill-opacity="0.54"/>
+    <circle cx="679.5" cy="10" r="1.47" fill="#818CF8" fill-opacity="0.54"/>
+    <circle cx="506.0" cy="10" r="1.44" fill="#818CF8" fill-opacity="0.52"/>
+    <circle cx="694.0" cy="10" r="1.44" fill="#818CF8" fill-opacity="0.52"/>
+    <circle cx="491.5" cy="10" r="1.42" fill="#475569" fill-opacity="0.40"/>
+    <circle cx="708.5" cy="10" r="1.42" fill="#475569" fill-opacity="0.40"/>
+    <circle cx="477.0" cy="10" r="1.39" fill="#475569" fill-opacity="0.38"/>
+    <circle cx="723.0" cy="10" r="1.39" fill="#475569" fill-opacity="0.38"/>
+    <circle cx="462.5" cy="10" r="1.36" fill="#475569" fill-opacity="0.37"/>
+    <circle cx="737.5" cy="10" r="1.36" fill="#475569" fill-opacity="0.37"/>
+    <circle cx="448.0" cy="10" r="1.34" fill="#475569" fill-opacity="0.35"/>
+    <circle cx="752.0" cy="10" r="1.34" fill="#475569" fill-opacity="0.35"/>
+    <circle cx="433.5" cy="10" r="1.31" fill="#475569" fill-opacity="0.33"/>
+    <circle cx="766.5" cy="10" r="1.31" fill="#475569" fill-opacity="0.33"/>
+    <circle cx="419.0" cy="10" r="1.29" fill="#475569" fill-opacity="0.31"/>
+    <circle cx="781.0" cy="10" r="1.29" fill="#475569" fill-opacity="0.31"/>
+    <circle cx="404.5" cy="10" r="1.26" fill="#475569" fill-opacity="0.29"/>
+    <circle cx="795.5" cy="10" r="1.26" fill="#475569" fill-opacity="0.29"/>
+    <circle cx="390.0" cy="10" r="1.23" fill="#475569" fill-opacity="0.28"/>
+    <circle cx="810.0" cy="10" r="1.23" fill="#475569" fill-opacity="0.28"/>
+    <circle cx="375.5" cy="10" r="1.21" fill="#475569" fill-opacity="0.26"/>
+    <circle cx="824.5" cy="10" r="1.21" fill="#475569" fill-opacity="0.26"/>
+    <circle cx="361.0" cy="10" r="1.18" fill="#475569" fill-opacity="0.24"/>
+    <circle cx="839.0" cy="10" r="1.18" fill="#475569" fill-opacity="0.24"/>
+    <circle cx="346.5" cy="10" r="1.15" fill="#475569" fill-opacity="0.23"/>
+    <circle cx="853.5" cy="10" r="1.15" fill="#475569" fill-opacity="0.23"/>
+    <circle cx="332.0" cy="10" r="1.13" fill="#475569" fill-opacity="0.21"/>
+    <circle cx="868.0" cy="10" r="1.13" fill="#475569" fill-opacity="0.21"/>
+    <circle cx="317.5" cy="10" r="1.10" fill="#475569" fill-opacity="0.20"/>
+    <circle cx="882.5" cy="10" r="1.10" fill="#475569" fill-opacity="0.20"/>
+    <circle cx="303.0" cy="10" r="1.07" fill="#475569" fill-opacity="0.18"/>
+    <circle cx="897.0" cy="10" r="1.07" fill="#475569" fill-opacity="0.18"/>
+    <circle cx="288.5" cy="10" r="1.05" fill="#475569" fill-opacity="0.17"/>
+    <circle cx="911.5" cy="10" r="1.05" fill="#475569" fill-opacity="0.17"/>
+    <circle cx="274.0" cy="10" r="1.02" fill="#475569" fill-opacity="0.15"/>
+    <circle cx="926.0" cy="10" r="1.02" fill="#475569" fill-opacity="0.15"/>
+    <circle cx="259.5" cy="10" r="0.99" fill="#475569" fill-opacity="0.14"/>
+    <circle cx="940.5" cy="10" r="0.99" fill="#475569" fill-opacity="0.14"/>
+    <circle cx="245.0" cy="10" r="0.97" fill="#475569" fill-opacity="0.12"/>
+    <circle cx="955.0" cy="10" r="0.97" fill="#475569" fill-opacity="0.12"/>
+    <circle cx="230.5" cy="10" r="0.94" fill="#475569" fill-opacity="0.11"/>
+    <circle cx="969.5" cy="10" r="0.94" fill="#475569" fill-opacity="0.11"/>
+    <circle cx="216.0" cy="10" r="0.91" fill="#475569" fill-opacity="0.10"/>
+    <circle cx="984.0" cy="10" r="0.91" fill="#475569" fill-opacity="0.10"/>
+    <circle cx="201.5" cy="10" r="0.89" fill="#475569" fill-opacity="0.08"/>
+    <circle cx="998.5" cy="10" r="0.89" fill="#475569" fill-opacity="0.08"/>
+    <circle cx="187.0" cy="10" r="0.86" fill="#475569" fill-opacity="0.07"/>
+    <circle cx="1013.0" cy="10" r="0.86" fill="#475569" fill-opacity="0.07"/>
+    <circle cx="172.5" cy="10" r="0.84" fill="#475569" fill-opacity="0.06"/>
+    <circle cx="1027.5" cy="10" r="0.84" fill="#475569" fill-opacity="0.06"/>
+    <circle cx="158.0" cy="10" r="0.81" fill="#475569" fill-opacity="0.05"/>
+    <circle cx="1042.0" cy="10" r="0.81" fill="#475569" fill-opacity="0.05"/>
+    <circle cx="143.5" cy="10" r="0.78" fill="#475569" fill-opacity="0.05"/>
+    <circle cx="1056.5" cy="10" r="0.78" fill="#475569" fill-opacity="0.05"/>
+    <circle cx="129.0" cy="10" r="0.76" fill="#475569" fill-opacity="0.05"/>
+    <circle cx="1071.0" cy="10" r="0.76" fill="#475569" fill-opacity="0.05"/>
+    <circle cx="114.5" cy="10" r="0.73" fill="#475569" fill-opacity="0.05"/>
+    <circle cx="1085.5" cy="10" r="0.73" fill="#475569" fill-opacity="0.05"/>
+    <circle cx="100.0" cy="10" r="0.70" fill="#475569" fill-opacity="0.05"/>
+    <circle cx="1100.0" cy="10" r="0.70" fill="#475569" fill-opacity="0.05"/>
+    <circle cx="85.5" cy="10" r="0.68" fill="#475569" fill-opacity="0.05"/>
+    <circle cx="1114.5" cy="10" r="0.68" fill="#475569" fill-opacity="0.05"/>
+    <circle cx="71.0" cy="10" r="0.65" fill="#475569" fill-opacity="0.05"/>
+    <circle cx="1129.0" cy="10" r="0.65" fill="#475569" fill-opacity="0.05"/>
+  </g>
+
+  <!-- Center accent cluster: Mint, Indigo, Electric Blue, and crisp Lightsaber Red pinpoint -->
+  <circle cx="576" cy="10" r="1.8" fill="#2DD4BF" fill-opacity="0.9"/>
+  <circle cx="588" cy="10" r="2.0" fill="#818CF8" fill-opacity="0.92"/>
+  <circle cx="600" cy="10" r="7.5" fill="url(#red-pin-glow)" class="pin-pulse"/>
+  <circle cx="600" cy="10" r="2.3" fill="#FF2E43"/>
+  <circle cx="600" cy="10" r="0.9" fill="#FFE4E7"/>
+  <circle cx="612" cy="10" r="2.0" fill="#38BDF8" fill-opacity="0.95"/>
+  <circle cx="624" cy="10" r="1.8" fill="#2DD4BF" fill-opacity="0.9"/>
+</svg>

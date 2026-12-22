@@ -1,26 +1,24 @@
 <div align="center">
 
-  <!-- Header Banner (Tech Innovation Theme: #0b0e14 base, #38bdf8 accent) -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0b0e14,131924,26314a,38bdf8&height=220&section=header&text=Mahi%20Nigam&fontSize=64&fontAlignY=36&desc=Applied%20ML%20%E2%80%A2%20Strategic%20Systems%20%E2%80%A2%20Backend%20Engineering&descFontSize=19&descAlignY=62&fontColor=e8eef7" width="100%" alt="Mahi Nigam" />
+  <!-- Hero Banner (Orbital Dot-Matrix Theme: #0B0F1A base, #38BDF8 / #818CF8 / #2DD4BF / #FF2E43 accents) -->
+  <img src="./assets/hero.svg" width="100%" alt="Mahi Nigam — Applied ML • Strategic Systems • Backend Engineering" />
 
-  <!-- Live Typing Subtitle -->
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Game+Theory+%E2%80%A2+Multi-Agent+Systems+%E2%80%A2+Incentive+Design;Building+resilient+APIs%2C+caching+layers%2C+and+RAG+pipelines;Turning+models+into+deterministic+production+services" alt="Typing Tagline" />
-  </a>
+  <!-- Animated Tagline -->
+  <img src="./assets/tagline.svg" width="820" alt="Game Theory • Multi-Agent Systems • Incentive Design | Building resilient APIs, caching layers, and RAG pipelines | Turning models into deterministic production services" />
 
   <br />
 
   <!-- High-Contrast Badges & Metrics -->
   <p align="center">
-    <a href="https://linkedin.com/in/mahinigam"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=flat-square&logo=linkedin&logoColor=white&labelColor=0b0e14" alt="LinkedIn" /></a>
-    <a href="https://twitter.com/immahinigam"><img src="https://img.shields.io/badge/X-181717?style=flat-square&logo=x&logoColor=white&labelColor=0b0e14" alt="X" /></a>
-    <a href="mailto:i.mahinigam@gmail.com"><img src="https://img.shields.io/badge/EMAIL-EA4335?style=flat-square&logo=gmail&logoColor=white&labelColor=0b0e14" alt="Email" /></a>
-    <a href="https://github.com/mahinigam"><img src="https://komarev.com/ghpvc/?username=mahinigam&style=flat-square&color=38bdf8&label=SYS::VISITORS" alt="Profile Views" /></a>
+    <a href="https://linkedin.com/in/mahinigam"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=flat-square&logo=linkedin&logoColor=white&labelColor=0B0F1A" alt="LinkedIn" /></a> &nbsp;
+    <a href="https://twitter.com/immahinigam"><img src="https://img.shields.io/badge/%40immahinigam-818CF8?style=flat-square&logo=x&logoColor=white&labelColor=0B0F1A" alt="X @immahinigam" /></a> &nbsp;
+    <a href="mailto:i.mahinigam@gmail.com"><img src="https://img.shields.io/badge/EMAIL-FF2E43?style=flat-square&logo=gmail&logoColor=white&labelColor=0B0F1A" alt="Email" /></a> &nbsp;
+    <a href="https://github.com/mahinigam"><img src="https://komarev.com/ghpvc/?username=mahinigam&color=38bdf8&label=VISITORS&labelColor=0B0F1A&style=flat-square" alt="Profile Views" /></a>
   </p>
 
 </div>
 
----
+<p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
 
 ### [ 01 ] A LITTLE ABOUT ME
 
@@ -32,7 +30,7 @@ The questions I keep coming back to:
 - **When do people—or agents—cooperate?** Game theory gives me a way to think about incentives, repeated interactions, and multi-agent systems.
 - **What makes software dependable?** I like building APIs and backend systems where observability, caching, and clear interfaces matter as much as the happy path.
 
----
+<p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
 
 ### [ 02 ] TECHNICAL TOOLBOX
 
@@ -55,7 +53,7 @@ The questions I keep coming back to:
 
 </div>
 
----
+<p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
 
 ### [ 03 ] QUESTIONS I LIKE TO PULL APART
 
@@ -71,8 +69,8 @@ I like ideas that look simple until incentives get involved. These are illustrat
 <tr>
 <th colspan="2" align="left">
 <code>[sys::daemon] // equilibrium-analyzer:v2.1 [PID: 2048]</code> &nbsp;
-<img src="https://img.shields.io/badge/STATUS-CONVERGED-10b981?style=flat-square&labelColor=0b0e14" height="18" alt="Status" />
-<img src="https://img.shields.io/badge/EQUILIBRIUM-NASH_STABLE_≠_PARETO_OPTIMAL-38bdf8?style=flat-square&labelColor=0b0e14" height="18" alt="State" />
+<img src="https://img.shields.io/badge/STATUS-CONVERGED-2DD4BF?style=flat-square&labelColor=0B0F1A" height="18" alt="Status" />
+<img src="https://img.shields.io/badge/EQUILIBRIUM-NASH_STABLE_≠_PARETO_OPTIMAL-38BDF8?style=flat-square&labelColor=0B0F1A" height="18" alt="State" />
 </th>
 </tr>
 <tr>
@@ -100,7 +98,7 @@ At <code>(1, 1)</code>, unilateral deviation is strictly penalized. Yet, it rema
 <td width="52%" valign="top">
 <p>
 <code><b>[TELEMETRY_LOGS]</b></code><br />
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=12&pause=1200&color=38BDF8&background=0B0E1400&vCenter=true&width=410&lines=%3E%20evaluating%20strategic%20payoff%20matrix...;%3E%20unilateral%20deviation%20check%3A%20dU/ds%20%3D%200%20%5BNASH%5D;%3E%20global%20welfare%20check%3A%20%283%2C3%29%20%3E%20%281%2C1%29%20%5BPARETO%20INFERIOR%5D;%3E%20systemic%20lock-in%3A%20stability%20%21%3D%20optimality" alt="Live Telemetry" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=12&pause=1200&color=38BDF8&background=0B0F1A00&vCenter=true&width=410&lines=%3E%20evaluating%20strategic%20payoff%20matrix...;%3E%20unilateral%20deviation%20check%3A%20dU/ds%20%3D%200%20%5BNASH%5D;%3E%20global%20welfare%20check%3A%20%283%2C3%29%20%3E%20%281%2C1%29%20%5BPARETO%20INFERIOR%5D;%3E%20systemic%20lock-in%3A%20stability%20%21%3D%20optimality" alt="Live Telemetry" />
 </p>
 <p>
 • <b>Stability Property:</b> <code>Zero unilateral incentive to deviate (∂uᵢ/∂sᵢ ≤ 0)</code><br />
@@ -140,8 +138,8 @@ At <code>(1, 1)</code>, neither can unilaterally raise prices without conceding 
 <tr>
 <th colspan="2" align="left">
 <code>[sys::daemon] // iterated-game-engine:v3.0 [PID: 4096]</code> &nbsp;
-<img src="https://img.shields.io/badge/STATUS-ITERATING_R1000-10b981?style=flat-square&labelColor=0b0e14" height="18" alt="Status" />
-<img src="https://img.shields.io/badge/STRATEGY-TIT_FOR_TAT_RECIPROCITY-38bdf8?style=flat-square&labelColor=0b0e14" height="18" alt="Policy" />
+<img src="https://img.shields.io/badge/STATUS-ITERATING_R1000-2DD4BF?style=flat-square&labelColor=0B0F1A" height="18" alt="Status" />
+<img src="https://img.shields.io/badge/STRATEGY-TIT_FOR_TAT_RECIPROCITY-818CF8?style=flat-square&labelColor=0B0F1A" height="18" alt="Policy" />
 </th>
 </tr>
 <tr>
@@ -163,7 +161,7 @@ ITERATED HORIZON (DISCOUNT FACTOR δ):
 <td width="52%" valign="top">
 <p>
 <code><b>[TELEMETRY_LOGS]</b></code><br />
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=12&pause=1200&color=38BDF8&background=0B0E1400&vCenter=true&width=410&lines=%3E%20iterated%20horizon%3A%20discounted%20%28delta%20%3D%200.95%29...;%3E%20round%20842%3A%20player_1%20coop%20-%3E%20player_2%20mirrors%20%28TFT%29...;%3E%20folk%20theorem%20satisfied%3A%20delta%20%3E%3D%20%28T-R%29/%28T-P%29...;%3E%20emergent%20cooperation%20sustained%20without%20altruism" alt="Live Iteration Stream" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=12&pause=1200&color=38BDF8&background=0B0F1A00&vCenter=true&width=410&lines=%3E%20iterated%20horizon%3A%20discounted%20%28delta%20%3D%200.95%29...;%3E%20round%20842%3A%20player_1%20coop%20-%3E%20player_2%20mirrors%20%28TFT%29...;%3E%20folk%20theorem%20satisfied%3A%20delta%20%3E%3D%20%28T-R%29/%28T-P%29...;%3E%20emergent%20cooperation%20sustained%20without%20altruism" alt="Live Iteration Stream" />
 </p>
 <p>
 • <b>Tit-for-Tat State Machine:</b> <code>Cooperate on t=0 ➔ mirror a_{t-1} ➔ immediately forgive on return</code><br />
@@ -210,8 +208,8 @@ This structure explains stability in technical consortia, distributed consensus 
 <tr>
 <th colspan="2" align="left">
 <code>[sys::daemon] // coopetition-mesh:v1.8 [PID: 8192]</code> &nbsp;
-<img src="https://img.shields.io/badge/STATUS-EQUILIBRIUM_ACTIVE-10b981?style=flat-square&labelColor=0b0e14" height="18" alt="Status" />
-<img src="https://img.shields.io/badge/TOPOLOGY-NON--ZERO--SUM_DUALITY-38bdf8?style=flat-square&labelColor=0b0e14" height="18" alt="Structure" />
+<img src="https://img.shields.io/badge/STATUS-EQUILIBRIUM_ACTIVE-2DD4BF?style=flat-square&labelColor=0B0F1A" height="18" alt="Status" />
+<img src="https://img.shields.io/badge/TOPOLOGY-NON--ZERO--SUM_DUALITY-38BDF8?style=flat-square&labelColor=0B0F1A" height="18" alt="Structure" />
 </th>
 </tr>
 <tr>
@@ -234,7 +232,7 @@ Market participants benefit from collaborative coordination at the foundational 
 <td width="52%" valign="top">
 <p>
 <code><b>[TELEMETRY_LOGS]</b></code><br />
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=12&pause=1200&color=38BDF8&background=0B0E1400&vCenter=true&width=410&lines=%3E%20mapping%20payoff%20duality%3A%20infra%20vs%20customer%20capture...;%3E%20positive-sum%20protocol%3A%20surplus%20expanded%20by%203.2x...;%3E%20zero-sum%20application%3A%20Bertrand%20price%20competition...;%3E%20co-opetition%3A%20shared%20standard%20%2B%20product%20rivalry" alt="Live Coopetition Stream" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=12&pause=1200&color=38BDF8&background=0B0F1A00&vCenter=true&width=410&lines=%3E%20mapping%20payoff%20duality%3A%20infra%20vs%20customer%20capture...;%3E%20positive-sum%20protocol%3A%20surplus%20expanded%20by%203.2x...;%3E%20zero-sum%20application%3A%20Bertrand%20price%20competition...;%3E%20co-opetition%3A%20shared%20standard%20%2B%20product%20rivalry" alt="Live Coopetition Stream" />
 </p>
 <p>
 • <b>Network Effect Tier:</b> <code>Shared infrastructure expands aggregate surplus (+3.2x market base)</code><br />
@@ -266,7 +264,7 @@ In Game Theory, an agent's payoff function cannot be evaluated in isolation—it
 
 </details>
 
----
+<p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
 
 ### [ 04 ] REPOSITORY SUMMARY
 
@@ -277,13 +275,9 @@ In Game Theory, an agent's payoff function cannot be evaluated in isolation—it
 ### [ 05 ] SOURCE CODE DISTRIBUTION
 
 <!--START:languages-->
-```text
-TypeScript    ████████████░░░░░░░░  57.8%
-Python        █████░░░░░░░░░░░░░░░  25.3%
-JavaScript    ██░░░░░░░░░░░░░░░░░░   9.2%
-Rust          █░░░░░░░░░░░░░░░░░░░   4.2%
-Swift         ░░░░░░░░░░░░░░░░░░░░   1.3%
-```
+<p align="center">
+  <img src="./assets/languages.svg" width="100%" alt="Source code distribution: TypeScript 57.8%, Python 25.3%, JavaScript 9.2%, Rust 4.2%, Swift 1.3%, Other 2.2%" />
+</p>
 <!--END:languages-->
 
 ### [ 06 ] EVENT ACTIVITY LOG
@@ -296,7 +290,7 @@ Swift         ░░░░░░░░░░░░░░░░░░░░   1.3
 - `2026-12-21` Pushed to [mahinigam/portfolio-website](https://github.com/mahinigam/portfolio-website)
 <!--END:activity-->
 
----
+<p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
 
 <p align="center">
   Have a question about a model, an incentive, or a stubborn backend bug? I’m always up for a thoughtful conversation or a useful collaboration. <br />
