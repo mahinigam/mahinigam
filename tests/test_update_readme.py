@@ -107,7 +107,7 @@ class GeneratedSectionTests(unittest.TestCase):
         )
         self.assertIn("Other", svg_text)
         self.assertIn("2.2%", svg_text)
-        self.assertIn("#64748B", svg_text)
+        self.assertIn("#94A3B8", svg_text)
         ET.fromstring(svg_text)
 
     def test_render_languages_svg_escapes_special_chars_and_uses_palette(self):
@@ -122,13 +122,14 @@ class GeneratedSectionTests(unittest.TestCase):
         svg_text = MODULE.render_languages_svg(entries, total_bytes=1000)
 
         root = ET.fromstring(svg_text)
-        self.assertEqual(root.attrib["viewBox"], "0 0 840 388")
+        self.assertEqual(root.attrib["viewBox"], "0 0 880 360")
         self.assertIn("C &amp; C++", svg_text)
         self.assertIn("Swift &lt;6&gt;", svg_text)
-        self.assertIn("#38BDF8", svg_text)
-        self.assertIn("#FF2E43", svg_text)
-        self.assertIn("#64748B", svg_text)
+        self.assertIn("#00E5FF", svg_text)
+        self.assertIn("#FF1E3C", svg_text)
+        self.assertIn("#94A3B8", svg_text)
         self.assertIn("SOURCE CODE DISTRIBUTION", svg_text)
+        self.assertIn("SCALED RADAR", svg_text)
 
     def test_build_languages_rate_limit_preserves_existing_svg(self):
         repos = [{"languages_url": "https://api.github.com/repos/example/a/languages"}]
