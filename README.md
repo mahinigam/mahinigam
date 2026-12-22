@@ -284,11 +284,11 @@ In Game Theory, an agent's payoff function cannot be evaluated in isolation—it
 
 <!--START:languages-->
 ```text
-TypeScript    ████████████░░░░░░░░  59.7%
-Python        █████░░░░░░░░░░░░░░░  26.4%
-JavaScript    ██░░░░░░░░░░░░░░░░░░   9.6%
+TypeScript    ████████████░░░░░░░░  57.8%
+Python        █████░░░░░░░░░░░░░░░  25.3%
+JavaScript    ██░░░░░░░░░░░░░░░░░░   9.2%
+Rust          █░░░░░░░░░░░░░░░░░░░   4.2%
 Swift         ░░░░░░░░░░░░░░░░░░░░   1.3%
-Java          ░░░░░░░░░░░░░░░░░░░░   1.2%
 ```
 <!--END:languages-->
 
