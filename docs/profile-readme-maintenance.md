@@ -12,12 +12,11 @@ The `scripts/update_readme.py` script should only replace content inside those m
 
 ```bash
 python -m py_compile scripts/update_readme.py
-python scripts/update_readme.py
+python -m unittest discover -s tests -v
 git diff --check
-git diff -- README.md
 ```
 
-The updater calls the public GitHub API and may be affected by rate limits or temporary failures. If an individual section fails, the intended behavior is to preserve that section's previous text. Inspect the diff before accepting a generated change.
+The unit tests are fully offline and verify the updater's calculations, README markers, and behavior when a generated section cannot be refreshed. To refresh the README locally, run `python scripts/update_readme.py`; this calls the public GitHub API and may be affected by rate limits or temporary failures. If an individual section fails, the updater preserves its previous text. Review `git diff -- README.md` before accepting generated output.
 
 ## Workflow safety
 
