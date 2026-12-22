@@ -22,30 +22,15 @@
 
 ---
 
-### [ 01 ] SYSTEM ARCHITECTURE & STRATEGIC FOCUS
+### [ 01 ] A LITTLE ABOUT ME
 
-Computer Science undergraduate working across **Applied Machine Learning, Strategic Systems, and Backend Architecture**. Focused on moving mathematical models and algorithms into deterministic, observable production services.
+I’m Mahi, a computer science undergrad who likes connecting ideas that don’t always share a room: machine learning, game theory, and backend engineering. I enjoy taking an idea from a model or a whiteboard and figuring out what it takes to make it useful in the real world.
 
-```
-┌────────────────────────────────────────────────────────────────────────┐
-│               INDIVIDUAL & COLLECTIVE INCENTIVE SIGNALS                │
-└───────────────────────────────────┬────────────────────────────────────┘
-                                    │
-                                    ▼
-┌────────────────────────────────────────────────────────────────────────┐
-│             STRATEGIC DECISION-MAKING & REPEATED HORIZONS              │
-└───────────────────┬────────────────────────────────┬───────────────────┘
-                    │                                │
-                    ▼                                ▼
-┌───────────────────────────────────────┐ ┌──────────────────────────────┐
-│ EQUILIBRIUM STABILITY                 │ │ SYSTEMIC WELFARE             │
-│ Unilateral Deviation Proof (Nash Sunk)│ │ Pareto Dominance (Reciprocal)│
-└───────────────────────────────────────┘ └──────────────────────────────┘
-```
+The questions I keep coming back to:
 
-- **Applied Machine Learning:** Fraud classification, computer vision, document intelligence, and automated evaluation metrics.
-- **Strategic Decision-Making & Game Theory:** Nash equilibrium analysis, repeated games, mechanism design, and cooperative multi-agent dynamics.
-- **Backend & Distributed Systems:** Asynchronous services in FastAPI and Flask, worker queues, caching architectures (Redis), and graph relations (Neo4j).
+- **Can we trust the model?** I’m interested in applied ML, from fraud classification and computer vision to document intelligence and better evaluation.
+- **When do people—or agents—cooperate?** Game theory gives me a way to think about incentives, repeated interactions, and multi-agent systems.
+- **What makes software dependable?** I like building APIs and backend systems where observability, caching, and clear interfaces matter as much as the happy path.
 
 ---
 
@@ -72,7 +57,14 @@ Computer Science undergraduate working across **Applied Machine Learning, Strate
 
 ---
 
-### [ 03 ] STRATEGIC SIMULATION LABS
+### [ 03 ] QUESTIONS I LIKE TO PULL APART
+
+I like ideas that look simple until incentives get involved. These are illustrative thought experiments—not live system telemetry—about stability, cooperation, and tradeoffs.
+
+<details>
+<summary><b>Open the strategy lab notes</b></summary>
+
+<br />
 
 <!-- ==================== STATION 1: NASH EQUILIBRIUM VS. PARETO OPTIMALITY ==================== -->
 <table width="100%">
@@ -272,6 +264,8 @@ In Game Theory, an agent's payoff function cannot be evaluated in isolation—it
 </tr>
 </table>
 
+</details>
+
 ---
 
 ### [ 04 ] REPOSITORY SUMMARY
@@ -305,6 +299,6 @@ Swift         ░░░░░░░░░░░░░░░░░░░░   1.3
 ---
 
 <p align="center">
-  Open to research, engineering, and collaboration on AI/ML, Strategic Systems, and Backend Architecture. <br />
-  <sub>Engineered with precision • <a href="https://github.com/mahinigam">github.com/mahinigam</a></sub>
+  Have a question about a model, an incentive, or a stubborn backend bug? I’m always up for a thoughtful conversation or a useful collaboration. <br />
+  <sub>Built with curiosity (and a healthy respect for edge cases) • <a href="https://github.com/mahinigam">github.com/mahinigam</a></sub>
 </p>
