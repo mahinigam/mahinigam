@@ -55,7 +55,7 @@ Computer Science undergraduate working across **Applied Machine Learning, Strate
 
 #### RUNTIMES & CORE LANGUAGES
 <p>
-  <img src="https://skillicons.dev/icons?i=python,ts,postgres,cpp,r&perline=10" alt="Languages" />
+  <img src="https://skillicons.dev/icons?i=python,ts,rust,js&perline=10" alt="Languages" />
 </p>
 
 #### STATISTICAL MODELING & DATA SYSTEMS
