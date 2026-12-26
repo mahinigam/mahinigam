@@ -1,3 +1,11 @@
+<p align="center">
+  <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/mahinigam-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/mahinigam-light.svg" />
+      <img alt="mahinigam — adaptive editorial SVG plate" src="./assets/mahinigam-light.svg" width="100%" />
+    </picture>
+</p>
+
 <div align="center">
 
   <!-- Hero Banner (Orbital Dot-Matrix Theme: #0B0F1A base, #38BDF8 / #818CF8 / #2DD4BF / #FF2E43 accents) -->
