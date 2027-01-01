@@ -61,96 +61,96 @@
     <circle cx="132.3" cy="230.0" r="1.25" fill="#334155"/>
     <line x1="212" y1="184" x2="132.3" y2="138.0" stroke="#192233" stroke-width="0.5"/>
     <circle cx="132.3" cy="138.0" r="1.25" fill="#334155"/>
-    <polygon points="212.0,92.0 264.0,154.0 248.9,205.3 212.0,208.7 200.5,190.7 193.6,173.4" fill="url(#radar-fill)" stroke="url(#radar-stroke)" stroke-width="1.4" stroke-linejoin="round" filter="url(#glow-sm)"/>
-    <polygon points="212.0,92.0 264.0,154.0 248.9,205.3 212.0,208.7 200.5,190.7 193.6,173.4" fill="none" stroke="url(#radar-stroke)" stroke-width="0.95" stroke-linejoin="round"/>
-    <circle cx="219.4" cy="100.9" r="0.72" fill="#F8FAFC" opacity="0.42"/>
-    <circle cx="226.9" cy="109.7" r="0.72" fill="#F8FAFC" opacity="0.42"/>
-    <circle cx="234.3" cy="118.6" r="0.72" fill="#F8FAFC" opacity="0.42"/>
-    <circle cx="241.7" cy="127.4" r="0.72" fill="#F8FAFC" opacity="0.42"/>
-    <circle cx="249.1" cy="136.3" r="0.72" fill="#F8FAFC" opacity="0.42"/>
-    <circle cx="256.6" cy="145.1" r="0.72" fill="#F8FAFC" opacity="0.42"/>
-    <circle cx="261.9" cy="161.3" r="0.72" fill="#F8FAFC" opacity="0.42"/>
-    <circle cx="259.7" cy="168.6" r="0.72" fill="#F8FAFC" opacity="0.42"/>
-    <circle cx="257.5" cy="176.0" r="0.72" fill="#F8FAFC" opacity="0.42"/>
-    <circle cx="255.4" cy="183.3" r="0.72" fill="#F8FAFC" opacity="0.42"/>
-    <circle cx="253.2" cy="190.7" r="0.72" fill="#F8FAFC" opacity="0.42"/>
-    <circle cx="251.1" cy="198.0" r="0.72" fill="#F8FAFC" opacity="0.42"/>
-    <circle cx="243.7" cy="205.8" r="0.72" fill="#F8FAFC" opacity="0.42"/>
-    <circle cx="238.4" cy="206.3" r="0.72" fill="#F8FAFC" opacity="0.42"/>
-    <circle cx="233.1" cy="206.8" r="0.72" fill="#F8FAFC" opacity="0.42"/>
-    <circle cx="227.8" cy="207.2" r="0.72" fill="#F8FAFC" opacity="0.42"/>
-    <circle cx="222.6" cy="207.7" r="0.72" fill="#F8FAFC" opacity="0.42"/>
-    <circle cx="217.3" cy="208.2" r="0.72" fill="#F8FAFC" opacity="0.42"/>
-    <circle cx="210.4" cy="206.1" r="0.72" fill="#F8FAFC" opacity="0.42"/>
-    <circle cx="208.7" cy="203.5" r="0.72" fill="#F8FAFC" opacity="0.42"/>
-    <circle cx="207.1" cy="201.0" r="0.72" fill="#F8FAFC" opacity="0.42"/>
-    <circle cx="205.4" cy="198.4" r="0.72" fill="#F8FAFC" opacity="0.42"/>
-    <circle cx="203.8" cy="195.8" r="0.72" fill="#F8FAFC" opacity="0.42"/>
-    <circle cx="202.1" cy="193.2" r="0.72" fill="#F8FAFC" opacity="0.42"/>
-    <circle cx="199.5" cy="188.2" r="0.72" fill="#F8FAFC" opacity="0.42"/>
-    <circle cx="198.5" cy="185.7" r="0.72" fill="#F8FAFC" opacity="0.42"/>
-    <circle cx="197.5" cy="183.3" r="0.72" fill="#F8FAFC" opacity="0.42"/>
-    <circle cx="196.6" cy="180.8" r="0.72" fill="#F8FAFC" opacity="0.42"/>
-    <circle cx="195.6" cy="178.3" r="0.72" fill="#F8FAFC" opacity="0.42"/>
-    <circle cx="194.6" cy="175.9" r="0.72" fill="#F8FAFC" opacity="0.42"/>
-    <circle cx="196.3" cy="161.8" r="0.72" fill="#F8FAFC" opacity="0.42"/>
-    <circle cx="198.9" cy="150.1" r="0.72" fill="#F8FAFC" opacity="0.42"/>
-    <circle cx="201.5" cy="138.5" r="0.72" fill="#F8FAFC" opacity="0.42"/>
-    <circle cx="204.1" cy="126.9" r="0.72" fill="#F8FAFC" opacity="0.42"/>
+    <polygon points="212.0,92.0 263.3,154.4 248.1,204.8 212.0,208.3 200.6,190.6 193.9,173.5" fill="url(#radar-fill)" stroke="url(#radar-stroke)" stroke-width="1.4" stroke-linejoin="round" filter="url(#glow-sm)"/>
+    <polygon points="212.0,92.0 263.3,154.4 248.1,204.8 212.0,208.3 200.6,190.6 193.9,173.5" fill="none" stroke="url(#radar-stroke)" stroke-width="0.95" stroke-linejoin="round"/>
+    <circle cx="219.3" cy="100.9" r="0.72" fill="#F8FAFC" opacity="0.42"/>
+    <circle cx="226.6" cy="109.8" r="0.72" fill="#F8FAFC" opacity="0.42"/>
+    <circle cx="234.0" cy="118.7" r="0.72" fill="#F8FAFC" opacity="0.42"/>
+    <circle cx="241.3" cy="127.7" r="0.72" fill="#F8FAFC" opacity="0.42"/>
+    <circle cx="248.6" cy="136.6" r="0.72" fill="#F8FAFC" opacity="0.42"/>
+    <circle cx="255.9" cy="145.5" r="0.72" fill="#F8FAFC" opacity="0.42"/>
+    <circle cx="261.1" cy="161.6" r="0.72" fill="#F8FAFC" opacity="0.42"/>
+    <circle cx="258.9" cy="168.8" r="0.72" fill="#F8FAFC" opacity="0.42"/>
+    <circle cx="256.8" cy="176.0" r="0.72" fill="#F8FAFC" opacity="0.42"/>
+    <circle cx="254.6" cy="183.2" r="0.72" fill="#F8FAFC" opacity="0.42"/>
+    <circle cx="252.4" cy="190.4" r="0.72" fill="#F8FAFC" opacity="0.42"/>
+    <circle cx="250.3" cy="197.6" r="0.72" fill="#F8FAFC" opacity="0.42"/>
+    <circle cx="242.9" cy="205.3" r="0.72" fill="#F8FAFC" opacity="0.42"/>
+    <circle cx="237.8" cy="205.8" r="0.72" fill="#F8FAFC" opacity="0.42"/>
+    <circle cx="232.6" cy="206.3" r="0.72" fill="#F8FAFC" opacity="0.42"/>
+    <circle cx="227.5" cy="206.8" r="0.72" fill="#F8FAFC" opacity="0.42"/>
+    <circle cx="222.3" cy="207.3" r="0.72" fill="#F8FAFC" opacity="0.42"/>
+    <circle cx="217.2" cy="207.8" r="0.72" fill="#F8FAFC" opacity="0.42"/>
+    <circle cx="210.4" cy="205.8" r="0.72" fill="#F8FAFC" opacity="0.42"/>
+    <circle cx="208.8" cy="203.3" r="0.72" fill="#F8FAFC" opacity="0.42"/>
+    <circle cx="207.1" cy="200.7" r="0.72" fill="#F8FAFC" opacity="0.42"/>
+    <circle cx="205.5" cy="198.2" r="0.72" fill="#F8FAFC" opacity="0.42"/>
+    <circle cx="203.9" cy="195.6" r="0.72" fill="#F8FAFC" opacity="0.42"/>
+    <circle cx="202.3" cy="193.1" r="0.72" fill="#F8FAFC" opacity="0.42"/>
+    <circle cx="199.7" cy="188.1" r="0.72" fill="#F8FAFC" opacity="0.42"/>
+    <circle cx="198.7" cy="185.7" r="0.72" fill="#F8FAFC" opacity="0.42"/>
+    <circle cx="197.8" cy="183.3" r="0.72" fill="#F8FAFC" opacity="0.42"/>
+    <circle cx="196.8" cy="180.8" r="0.72" fill="#F8FAFC" opacity="0.42"/>
+    <circle cx="195.8" cy="178.4" r="0.72" fill="#F8FAFC" opacity="0.42"/>
+    <circle cx="194.9" cy="176.0" r="0.72" fill="#F8FAFC" opacity="0.42"/>
+    <circle cx="196.5" cy="161.9" r="0.72" fill="#F8FAFC" opacity="0.42"/>
+    <circle cx="199.1" cy="150.2" r="0.72" fill="#F8FAFC" opacity="0.42"/>
+    <circle cx="201.7" cy="138.6" r="0.72" fill="#F8FAFC" opacity="0.42"/>
+    <circle cx="204.2" cy="126.9" r="0.72" fill="#F8FAFC" opacity="0.42"/>
     <circle cx="206.8" cy="115.3" r="0.72" fill="#F8FAFC" opacity="0.42"/>
     <circle cx="209.4" cy="103.6" r="0.72" fill="#F8FAFC" opacity="0.42"/>
     <circle cx="212.0" cy="92.0" r="7.5" fill="#00E5FF" opacity="0.22"/>
     <circle cx="212.0" cy="92.0" r="3.4" fill="#7DF9FF" filter="url(#glow-sm)"/>
     <circle cx="212.0" cy="92.0" r="1.25" fill="#FFFFFF" opacity="0.85"/>
-    <text x="212.0" y="74.0" text-anchor="middle" fill="#7DF9FF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700">TS <tspan fill="#64748B" font-weight="500">56.0%</tspan></text>
-    <circle cx="264.0" cy="154.0" r="7.5" fill="#A78BFA" opacity="0.22"/>
-    <circle cx="264.0" cy="154.0" r="3.4" fill="#C4B5FD" filter="url(#glow-sm)"/>
-    <circle cx="264.0" cy="154.0" r="1.25" fill="#FFFFFF" opacity="0.85"/>
-    <text x="309.0" y="134.5" text-anchor="start" fill="#C4B5FD" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700">PY <tspan fill="#64748B" font-weight="500">23.8%</tspan></text>
-    <circle cx="248.9" cy="205.3" r="7.5" fill="#00F5B8" opacity="0.22"/>
-    <circle cx="248.9" cy="205.3" r="3.4" fill="#7DFFD9" filter="url(#glow-sm)"/>
-    <circle cx="248.9" cy="205.3" r="1.25" fill="#FFFFFF" opacity="0.85"/>
-    <text x="309.0" y="241.5" text-anchor="start" fill="#7DFFD9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700">JS <tspan fill="#64748B" font-weight="500">12.0%</tspan></text>
-    <circle cx="212.0" cy="208.7" r="7.5" fill="#FF1E3C" opacity="0.22"/>
-    <circle cx="212.0" cy="208.7" r="3.4" fill="#FF6B7F" filter="url(#glow-sm)"/>
-    <circle cx="212.0" cy="208.7" r="1.25" fill="#FFFFFF" opacity="0.85"/>
+    <text x="212.0" y="74.0" text-anchor="middle" fill="#7DF9FF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700">TS <tspan fill="#64748B" font-weight="500">56.8%</tspan></text>
+    <circle cx="263.3" cy="154.4" r="7.5" fill="#A78BFA" opacity="0.22"/>
+    <circle cx="263.3" cy="154.4" r="3.4" fill="#C4B5FD" filter="url(#glow-sm)"/>
+    <circle cx="263.3" cy="154.4" r="1.25" fill="#FFFFFF" opacity="0.85"/>
+    <text x="309.0" y="134.5" text-anchor="start" fill="#C4B5FD" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700">PY <tspan fill="#64748B" font-weight="500">23.5%</tspan></text>
+    <circle cx="248.1" cy="204.8" r="7.5" fill="#00F5B8" opacity="0.22"/>
+    <circle cx="248.1" cy="204.8" r="3.4" fill="#7DFFD9" filter="url(#glow-sm)"/>
+    <circle cx="248.1" cy="204.8" r="1.25" fill="#FFFFFF" opacity="0.85"/>
+    <text x="309.0" y="241.5" text-anchor="start" fill="#7DFFD9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700">JS <tspan fill="#64748B" font-weight="500">11.7%</tspan></text>
+    <circle cx="212.0" cy="208.3" r="7.5" fill="#FF1E3C" opacity="0.22"/>
+    <circle cx="212.0" cy="208.3" r="3.4" fill="#FF6B7F" filter="url(#glow-sm)"/>
+    <circle cx="212.0" cy="208.3" r="1.25" fill="#FFFFFF" opacity="0.85"/>
     <text x="212.0" y="300.0" text-anchor="middle" fill="#FF6B7F" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700">RS <tspan fill="#64748B" font-weight="500">4.0%</tspan></text>
-    <circle cx="200.5" cy="190.7" r="7.5" fill="#FFD166" opacity="0.22"/>
-    <circle cx="200.5" cy="190.7" r="3.4" fill="#FFE8A3" filter="url(#glow-sm)"/>
-    <circle cx="200.5" cy="190.7" r="1.25" fill="#FFFFFF" opacity="0.85"/>
+    <circle cx="200.6" cy="190.6" r="7.5" fill="#FFD166" opacity="0.22"/>
+    <circle cx="200.6" cy="190.6" r="3.4" fill="#FFE8A3" filter="url(#glow-sm)"/>
+    <circle cx="200.6" cy="190.6" r="1.25" fill="#FFFFFF" opacity="0.85"/>
     <text x="115.0" y="241.5" text-anchor="end" fill="#FFE8A3" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700">SW <tspan fill="#64748B" font-weight="500">1.2%</tspan></text>
-    <circle cx="193.6" cy="173.4" r="7.5" fill="#94A3B8" opacity="0.22"/>
-    <circle cx="193.6" cy="173.4" r="3.4" fill="#CBD5E1" filter="url(#glow-sm)"/>
-    <circle cx="193.6" cy="173.4" r="1.25" fill="#FFFFFF" opacity="0.85"/>
-    <text x="115.0" y="134.5" text-anchor="end" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700">OTH <tspan fill="#64748B" font-weight="500">3.0%</tspan></text>
+    <circle cx="193.9" cy="173.5" r="7.5" fill="#94A3B8" opacity="0.22"/>
+    <circle cx="193.9" cy="173.5" r="3.4" fill="#CBD5E1" filter="url(#glow-sm)"/>
+    <circle cx="193.9" cy="173.5" r="1.25" fill="#FFFFFF" opacity="0.85"/>
+    <text x="115.0" y="134.5" text-anchor="end" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700">OTH <tspan fill="#64748B" font-weight="500">2.9%</tspan></text>
     <circle cx="212" cy="184" r="1.9" fill="#F8FAFC" opacity="0.55"/>
     <text x="212" y="314" text-anchor="middle" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.4" letter-spacing="1.4">&#8730;-SCALED RADAR  &#8226;  RELATIVE FOOTPRINT</text>
     <line x1="398" y1="74" x2="398" y2="302" stroke="#141B29" stroke-width="0.6"/>
     <text x="430" y="88" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="1.6">LANGUAGE</text>
     <text x="688" y="88" text-anchor="end" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="1.6">SIZE</text>
     <text x="844" y="88" text-anchor="end" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="1.6">SHARE</text>
-    <g aria-label="TypeScript 56.0%">
+    <g aria-label="TypeScript 56.8%">
       <circle cx="436" cy="114.0" r="5.5" fill="#00E5FF" opacity="0.20"/>
       <circle cx="436" cy="114.0" r="2.7" fill="#7DF9FF" filter="url(#glow-sm)"/>
       <text x="454" y="118.0" fill="#F8FAFC" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="600">TypeScript</text>
-      <text x="688" y="118.0" text-anchor="end" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">5.59 MB</text>
-      <text x="844" y="118.0" text-anchor="end" fill="#7DF9FF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">56.0%</text>
+      <text x="688" y="118.0" text-anchor="end" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">5.75 MB</text>
+      <text x="844" y="118.0" text-anchor="end" fill="#7DF9FF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">56.8%</text>
     </g>
     <line x1="430" y1="131.0" x2="844" y2="131.0" stroke="#111621" stroke-width="0.55"/>
-    <g aria-label="Python 23.8%">
+    <g aria-label="Python 23.5%">
       <circle cx="436" cy="148.0" r="5.5" fill="#A78BFA" opacity="0.20"/>
       <circle cx="436" cy="148.0" r="2.7" fill="#C4B5FD" filter="url(#glow-sm)"/>
       <text x="454" y="152.0" fill="#F8FAFC" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="600">Python</text>
       <text x="688" y="152.0" text-anchor="end" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">2.38 MB</text>
-      <text x="844" y="152.0" text-anchor="end" fill="#C4B5FD" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">23.8%</text>
+      <text x="844" y="152.0" text-anchor="end" fill="#C4B5FD" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">23.5%</text>
     </g>
     <line x1="430" y1="165.0" x2="844" y2="165.0" stroke="#111621" stroke-width="0.55"/>
-    <g aria-label="JavaScript 12.0%">
+    <g aria-label="JavaScript 11.7%">
       <circle cx="436" cy="182.0" r="5.5" fill="#00F5B8" opacity="0.20"/>
       <circle cx="436" cy="182.0" r="2.7" fill="#7DFFD9" filter="url(#glow-sm)"/>
       <text x="454" y="186.0" fill="#F8FAFC" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="600">JavaScript</text>
-      <text x="688" y="186.0" text-anchor="end" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">1.20 MB</text>
-      <text x="844" y="186.0" text-anchor="end" fill="#7DFFD9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">12.0%</text>
+      <text x="688" y="186.0" text-anchor="end" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">1.18 MB</text>
+      <text x="844" y="186.0" text-anchor="end" fill="#7DFFD9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">11.7%</text>
     </g>
     <line x1="430" y1="199.0" x2="844" y2="199.0" stroke="#111621" stroke-width="0.55"/>
     <g aria-label="Rust 4.0%">
@@ -169,22 +169,22 @@
       <text x="844" y="254.0" text-anchor="end" fill="#FFE8A3" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">1.2%</text>
     </g>
     <line x1="430" y1="267.0" x2="844" y2="267.0" stroke="#111621" stroke-width="0.55"/>
-    <g aria-label="Other 3.0%">
+    <g aria-label="Other 2.9%">
       <circle cx="436" cy="284.0" r="5.5" fill="#94A3B8" opacity="0.20"/>
       <circle cx="436" cy="284.0" r="2.7" fill="#CBD5E1" filter="url(#glow-sm)"/>
       <text x="454" y="288.0" fill="#F8FAFC" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="600">Other</text>
       <text x="688" y="288.0" text-anchor="end" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">297 KB</text>
-      <text x="844" y="288.0" text-anchor="end" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">3.0%</text>
+      <text x="844" y="288.0" text-anchor="end" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">2.9%</text>
     </g>
-    <rect x="34.0" y="329" width="451.9" height="4" rx="2" fill="#00E5FF" opacity="0.94"/>
-    <rect x="488.4" y="329" width="191.1" height="4" rx="2" fill="#A78BFA" opacity="0.94"/>
-    <rect x="682.0" y="329" width="95.2" height="4" rx="2" fill="#00F5B8" opacity="0.94"/>
-    <rect x="779.6" y="329" width="30.2" height="4" rx="2" fill="#FF1E3C" opacity="0.94"/>
-    <rect x="812.4" y="329" width="7.0" height="4" rx="2" fill="#FFD166" opacity="0.94"/>
-    <rect x="821.9" y="329" width="21.6" height="4" rx="2" fill="#94A3B8" opacity="0.94"/>
+    <rect x="34.0" y="329" width="458.6" height="4" rx="2" fill="#00E5FF" opacity="0.94"/>
+    <rect x="495.1" y="329" width="188.4" height="4" rx="2" fill="#A78BFA" opacity="0.94"/>
+    <rect x="686.0" y="329" width="92.1" height="4" rx="2" fill="#00F5B8" opacity="0.94"/>
+    <rect x="780.6" y="329" width="29.8" height="4" rx="2" fill="#FF1E3C" opacity="0.94"/>
+    <rect x="812.8" y="329" width="6.9" height="4" rx="2" fill="#FFD166" opacity="0.94"/>
+    <rect x="822.2" y="329" width="21.3" height="4" rx="2" fill="#94A3B8" opacity="0.94"/>
     <circle cx="34" cy="30" r="2.2" fill="#00E5FF" filter="url(#glow-sm)"/>
     <text x="48" y="34" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="2.4">SOURCE CODE DISTRIBUTION</text>
-    <text x="846" y="34" text-anchor="end" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1.4">9.99 MB  •  TOP LANGUAGES  •  EXCL. MARKUP</text>
+    <text x="846" y="34" text-anchor="end" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1.4">10.13 MB  •  TOP LANGUAGES  •  EXCL. MARKUP</text>
     <line x1="34" y1="50" x2="846" y2="50" stroke="#141B29" stroke-width="0.6"/>
   </g>
   <rect x="1" y="1" width="878" height="358" rx="16" fill="none" stroke="url(#border-grad)" stroke-width="0.8"/>
