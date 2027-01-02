@@ -284,7 +284,7 @@ In Game Theory, an agent's payoff function cannot be evaluated in isolation—it
 
 <!--START:languages-->
 <p align="center">
-  <img src="./assets/languages.svg" width="100%" alt="Source code distribution: TypeScript 56.8%, Python 23.5%, JavaScript 11.7%, Rust 4.0%, Swift 1.2%, Other 2.9%" />
+  <img src="./assets/languages.svg" width="100%" alt="Source code distribution: TypeScript 56.5%, Python 23.7%, JavaScript 11.7%, Rust 4.0%, Swift 1.2%, Other 3.0%" />
 </p>
 <!--END:languages-->
 
